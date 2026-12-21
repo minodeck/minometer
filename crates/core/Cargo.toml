@@ -1,0 +1,16 @@
+[package]
+name = "minometer-core"
+version = "0.1.1"
+edition = "2021"
+license = "Apache-2.0"
+description = "The core of MinoMeter: saved accounts, account switching and usage lookups for Claude Code and Codex"
+homepage = "https://minodeck.com/minometer"
+repository = "https://github.com/minodeck/minometer"
+publish = false
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+ureq = { version = "2.12", features = ["json"] }
